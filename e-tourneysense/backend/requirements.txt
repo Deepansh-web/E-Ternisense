@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+psycopg[binary]
+alembic
+pgvector
+pydantic>=2
+pydantic-settings
+python-dotenv
+pytest
+httpx

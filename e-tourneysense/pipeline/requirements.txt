@@ -1,0 +1,12 @@
+google-api-python-client
+yt-dlp
+youtube-transcript-api
+opencv-python-headless
+pillow
+anthropic
+faster-whisper
+sentence-transformers
+pydantic>=2
+python-dotenv
+apscheduler
+pytest

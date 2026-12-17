@@ -1,0 +1,46 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+npm-debug.log*
+
+# Large data (videos, frames, audio, DB dumps)
+data/raw/videos/*
+data/raw/frames/*
+data/raw/transcripts/*
+data/processed/*
+!data/**/.gitkeep
+*.mp4
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.sql.gz
+pgdata/
+
+# Model / vector caches
+.cache/
+models/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
